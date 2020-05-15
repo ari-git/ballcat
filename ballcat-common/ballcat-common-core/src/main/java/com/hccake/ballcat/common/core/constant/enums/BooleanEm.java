@@ -21,5 +21,5 @@ public enum BooleanEm {
      */
     FALSE(0);
 
-    private int value;
+    private final int value;
 }
