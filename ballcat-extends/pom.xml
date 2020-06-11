@@ -12,7 +12,7 @@
 	<artifactId>ballcat-extends</artifactId>
 	<packaging>pom</packaging>
 	<modules>
-		<module>mybatis-plus-extend</module>
-		<module>mybatis-plus-mysql-extend</module>
+		<module>ballcat-extend-mybatis-plus</module>
+		<module>ballcat-extend-mybatis-plus-mysql</module>
 	</modules>
 </project>
