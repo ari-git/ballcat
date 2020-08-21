@@ -43,7 +43,7 @@ public class Lov extends Model<Lov> {
 	private HttpMethod method;
 
 	@NotBlank
-	@ApiModelProperty("http请求参数设置位置")
+	@ApiModelProperty("http请求参数位置")
 	private HttpParamsPosition position;
 
 	@TableField("`key`")
@@ -55,13 +55,26 @@ public class Lov extends Model<Lov> {
 	private String fixedParams;
 
 	@ApiModelProperty("是否需要多选")
-	private boolean multiple;
+	private Boolean multiple;
 
 	@ApiModelProperty("是否需要搜索框")
-	private boolean search;
+	private Boolean search;
 
-	@ApiModelProperty("是否需要返回数据, false则不会有确定按钮`	`")
-	private boolean ret;
+	@ApiModelProperty("是否需要返回数据, false则不会有确定按钮")
+	private Boolean ret;
+
+	@ApiModelProperty("返回数据的字段")
+	private String retField;
+
+	@ApiModelProperty("返回字段数据类型 1 String 2 Number")
+	private Integer retFieldDataType;
+
+	/**
+	 * 更新时间
+	 */
+	@ApiModelProperty(value = "更新时间")
+	@TableField(fill = FieldFill.INSERT_UPDATE)
+	private LocalDateTime updateTime;
 
 	@TableField(fill = FieldFill.INSERT)
 	@ApiModelProperty("创建时间")
