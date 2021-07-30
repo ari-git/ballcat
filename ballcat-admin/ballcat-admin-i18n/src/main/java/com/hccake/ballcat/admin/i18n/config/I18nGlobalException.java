@@ -1,6 +1,6 @@
 package com.hccake.ballcat.admin.i18n.config;
 
-import com.hccake.ballcat.common.conf.exception.GlobalExceptionHandlerResolver;
+import com.hccake.ballcat.autoconfigure.web.exception.GlobalExceptionHandlerResolver;
 import com.hccake.ballcat.common.core.constant.GlobalConstants;
 import com.hccake.ballcat.common.core.exception.BusinessException;
 import com.hccake.ballcat.common.core.exception.handler.GlobalExceptionHandler;
