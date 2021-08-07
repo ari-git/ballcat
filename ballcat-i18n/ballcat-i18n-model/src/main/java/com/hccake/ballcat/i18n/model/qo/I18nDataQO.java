@@ -7,7 +7,7 @@ import lombok.Data;
 /**
  * 国际化信息 查询对象
  *
- * @author hccake 2021-08-04 11:31:49
+ * @author hccake 2021-08-06 10:48:25
  */
 @Data
 @ApiModel(value = "国际化信息查询对象")
@@ -15,10 +15,13 @@ public class I18nDataQO {
 
 	private static final long serialVersionUID = 1L;
 
-	/**
-	 * ID
-	 */
-	@ApiModelProperty(value = "ID")
-	private Integer id;
+	@ApiModelProperty(value = "国际化标识")
+	private String code;
+
+	@ApiModelProperty(value = "国际化标识")
+	private String message;
+
+	@ApiModelProperty(value = "国际化标识")
+	private String languageTag;
 
 }
