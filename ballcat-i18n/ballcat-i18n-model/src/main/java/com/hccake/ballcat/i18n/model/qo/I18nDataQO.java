@@ -18,10 +18,10 @@ public class I18nDataQO {
 	@ApiModelProperty(value = "国际化标识")
 	private String code;
 
-	@ApiModelProperty(value = "国际化标识")
+	@ApiModelProperty(value = "文本信息")
 	private String message;
 
-	@ApiModelProperty(value = "国际化标识")
+	@ApiModelProperty(value = "语言标签")
 	private String languageTag;
 
 }
